@@ -1,0 +1,5 @@
+# Reproducibility deposit status
+
+This private repository contains 71 previously deposited archive files (including split archives) covering Phases 1–8. The structural_data directory contains 32 source numerical exports transferred from the research Drive folder: six each of protein–ligand RMSD, RMSD–Rg, DCCM matrices and essential-dynamics projections; three 5HOW thermal MM-GBSA tables, three DFT tables, one QikProp table and one docking table. Source lengths were checked during transfer and repository paths and sizes were checked after commit.
+
+Pending: additional SID contact/RMSF/property exports, final Phase 9 audit, advanced figure package and complete raw trajectories. The latter are not required to rerun the QSAR models; their availability and redistribution terms should be reviewed separately. Third-party evidence files retain their original terms. All experimental QSAR labels remain provisional, and none of the 2,000 generated compounds received a qualified potency estimate. This is a private Git repository, not a public DOI-bearing deposit.
